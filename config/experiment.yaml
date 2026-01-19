@@ -1,0 +1,17 @@
+# Experiment Configuration
+
+# Azure OpenAI Settings
+azure:
+  deployment: "gpt-4o"
+  api_version: "2024-02-15-preview"
+
+# Experiment Settings
+tools_path: "data/tools/baseline_tools.json"
+tasks_path: "data/tasks/test_tasks.json"
+results_path: "data/results"
+
+# Number of trials per task
+num_trials: 3
+
+# LLM Settings
+temperature: 0  # Deterministic for reproducibility

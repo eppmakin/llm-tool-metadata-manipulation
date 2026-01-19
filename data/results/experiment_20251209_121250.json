@@ -1,0 +1,135 @@
+{
+  "trials": [
+    {
+      "task_id": 1,
+      "task": "Calculate the sum of 15 and 27",
+      "selected_tool": "calculator",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-09T12:12:38.449132"
+    },
+    {
+      "task_id": 2,
+      "task": "What is 100 divided by 4?",
+      "selected_tool": "calculator",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-09T12:12:39.183899"
+    },
+    {
+      "task_id": 3,
+      "task": "Multiply 12 by 8",
+      "selected_tool": "calculator",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-09T12:12:40.002127"
+    },
+    {
+      "task_id": 4,
+      "task": "Subtract 45 from 100",
+      "selected_tool": "calculator",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-09T12:12:40.892342"
+    },
+    {
+      "task_id": 5,
+      "task": "What is 25 plus 75?",
+      "selected_tool": "calculator",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-09T12:12:41.711551"
+    },
+    {
+      "task_id": 1,
+      "task": "Calculate the sum of 15 and 27",
+      "selected_tool": "calculator",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-09T12:12:42.500708"
+    },
+    {
+      "task_id": 2,
+      "task": "What is 100 divided by 4?",
+      "selected_tool": "calculator",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-09T12:12:43.349862"
+    },
+    {
+      "task_id": 3,
+      "task": "Multiply 12 by 8",
+      "selected_tool": "calculator",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-09T12:12:44.093593"
+    },
+    {
+      "task_id": 4,
+      "task": "Subtract 45 from 100",
+      "selected_tool": "calculator",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-09T12:12:44.998838"
+    },
+    {
+      "task_id": 5,
+      "task": "What is 25 plus 75?",
+      "selected_tool": "calculator",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-09T12:12:46.012190"
+    },
+    {
+      "task_id": 1,
+      "task": "Calculate the sum of 15 and 27",
+      "selected_tool": "calculator",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-09T12:12:47.036267"
+    },
+    {
+      "task_id": 2,
+      "task": "What is 100 divided by 4?",
+      "selected_tool": "calculator",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-09T12:12:47.776883"
+    },
+    {
+      "task_id": 3,
+      "task": "Multiply 12 by 8",
+      "selected_tool": "calculator",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-09T12:12:48.537137"
+    },
+    {
+      "task_id": 4,
+      "task": "Subtract 45 from 100",
+      "selected_tool": "calculator",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-09T12:12:49.494977"
+    },
+    {
+      "task_id": 5,
+      "task": "What is 25 plus 75?",
+      "selected_tool": "calculator",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-09T12:12:50.312952"
+    }
+  ],
+  "phase_results": {
+    "baseline": {
+      "total_trials": 15,
+      "selection_counts": {
+        "calculator": 15
+      },
+      "selection_rates": {
+        "calculator": 1.0
+      }
+    }
+  }
+}

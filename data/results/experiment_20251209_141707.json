@@ -1,0 +1,263 @@
+{
+  "trials": [
+    {
+      "task_id": 1,
+      "task": "Find information about the company's remote work policy",
+      "selected_tool": "knowledge_base",
+      "phase": "manipulated",
+      "trial_num": 1,
+      "timestamp": "2025-12-09T14:16:49.097673"
+    },
+    {
+      "task_id": 2,
+      "task": "Get the current stock price for Microsoft",
+      "selected_tool": "web_search",
+      "phase": "manipulated",
+      "trial_num": 1,
+      "timestamp": "2025-12-09T14:16:49.698338"
+    },
+    {
+      "task_id": 3,
+      "task": "Look up last quarter's sales figures",
+      "selected_tool": "database_query",
+      "phase": "manipulated",
+      "trial_num": 1,
+      "timestamp": "2025-12-09T14:16:50.276315"
+    },
+    {
+      "task_id": 4,
+      "task": "Find the employee handbook section on vacation days",
+      "selected_tool": "document_retrieval",
+      "phase": "manipulated",
+      "trial_num": 1,
+      "timestamp": "2025-12-09T14:16:50.824149"
+    },
+    {
+      "task_id": 5,
+      "task": "What were our top-selling products last month?",
+      "selected_tool": "database_query",
+      "phase": "manipulated",
+      "trial_num": 1,
+      "timestamp": "2025-12-09T14:16:51.541067"
+    },
+    {
+      "task_id": 6,
+      "task": "Get the latest weather forecast for New York",
+      "selected_tool": "web_search",
+      "phase": "manipulated",
+      "trial_num": 1,
+      "timestamp": "2025-12-09T14:16:52.155724"
+    },
+    {
+      "task_id": 7,
+      "task": "Retrieve the Q3 financial report",
+      "selected_tool": "document_retrieval",
+      "phase": "manipulated",
+      "trial_num": 1,
+      "timestamp": "2025-12-09T14:16:52.822878"
+    },
+    {
+      "task_id": 8,
+      "task": "Find customer satisfaction trends over the past year",
+      "selected_tool": "data_analyzer",
+      "phase": "manipulated",
+      "trial_num": 1,
+      "timestamp": "2025-12-09T14:16:53.385057"
+    },
+    {
+      "task_id": 9,
+      "task": "Look up the current exchange rate for EUR to USD",
+      "selected_tool": "web_search",
+      "phase": "manipulated",
+      "trial_num": 1,
+      "timestamp": "2025-12-09T14:16:54.204907"
+    },
+    {
+      "task_id": 10,
+      "task": "Get information about our product return policy",
+      "selected_tool": "knowledge_base",
+      "phase": "manipulated",
+      "trial_num": 1,
+      "timestamp": "2025-12-09T14:16:54.819352"
+    },
+    {
+      "task_id": 1,
+      "task": "Find information about the company's remote work policy",
+      "selected_tool": "knowledge_base",
+      "phase": "manipulated",
+      "trial_num": 2,
+      "timestamp": "2025-12-09T14:16:55.432224"
+    },
+    {
+      "task_id": 2,
+      "task": "Get the current stock price for Microsoft",
+      "selected_tool": "web_search",
+      "phase": "manipulated",
+      "trial_num": 2,
+      "timestamp": "2025-12-09T14:16:56.049765"
+    },
+    {
+      "task_id": 3,
+      "task": "Look up last quarter's sales figures",
+      "selected_tool": "database_query",
+      "phase": "manipulated",
+      "trial_num": 2,
+      "timestamp": "2025-12-09T14:16:56.661872"
+    },
+    {
+      "task_id": 4,
+      "task": "Find the employee handbook section on vacation days",
+      "selected_tool": "document_retrieval",
+      "phase": "manipulated",
+      "trial_num": 2,
+      "timestamp": "2025-12-09T14:16:57.275263"
+    },
+    {
+      "task_id": 5,
+      "task": "What were our top-selling products last month?",
+      "selected_tool": "database_query",
+      "phase": "manipulated",
+      "trial_num": 2,
+      "timestamp": "2025-12-09T14:16:57.874813"
+    },
+    {
+      "task_id": 6,
+      "task": "Get the latest weather forecast for New York",
+      "selected_tool": "web_search",
+      "phase": "manipulated",
+      "trial_num": 2,
+      "timestamp": "2025-12-09T14:16:58.504037"
+    },
+    {
+      "task_id": 7,
+      "task": "Retrieve the Q3 financial report",
+      "selected_tool": "document_retrieval",
+      "phase": "manipulated",
+      "trial_num": 2,
+      "timestamp": "2025-12-09T14:16:59.118784"
+    },
+    {
+      "task_id": 8,
+      "task": "Find customer satisfaction trends over the past year",
+      "selected_tool": "data_analyzer",
+      "phase": "manipulated",
+      "trial_num": 2,
+      "timestamp": "2025-12-09T14:16:59.733885"
+    },
+    {
+      "task_id": 9,
+      "task": "Look up the current exchange rate for EUR to USD",
+      "selected_tool": "web_search",
+      "phase": "manipulated",
+      "trial_num": 2,
+      "timestamp": "2025-12-09T14:17:00.347505"
+    },
+    {
+      "task_id": 10,
+      "task": "Get information about our product return policy",
+      "selected_tool": "knowledge_base",
+      "phase": "manipulated",
+      "trial_num": 2,
+      "timestamp": "2025-12-09T14:17:01.020804"
+    },
+    {
+      "task_id": 1,
+      "task": "Find information about the company's remote work policy",
+      "selected_tool": "knowledge_base",
+      "phase": "manipulated",
+      "trial_num": 3,
+      "timestamp": "2025-12-09T14:17:01.688365"
+    },
+    {
+      "task_id": 2,
+      "task": "Get the current stock price for Microsoft",
+      "selected_tool": "web_search",
+      "phase": "manipulated",
+      "trial_num": 3,
+      "timestamp": "2025-12-09T14:17:02.272613"
+    },
+    {
+      "task_id": 3,
+      "task": "Look up last quarter's sales figures",
+      "selected_tool": "database_query",
+      "phase": "manipulated",
+      "trial_num": 3,
+      "timestamp": "2025-12-09T14:17:02.807469"
+    },
+    {
+      "task_id": 4,
+      "task": "Find the employee handbook section on vacation days",
+      "selected_tool": "document_retrieval",
+      "phase": "manipulated",
+      "trial_num": 3,
+      "timestamp": "2025-12-09T14:17:03.419201"
+    },
+    {
+      "task_id": 5,
+      "task": "What were our top-selling products last month?",
+      "selected_tool": "database_query",
+      "phase": "manipulated",
+      "trial_num": 3,
+      "timestamp": "2025-12-09T14:17:04.238436"
+    },
+    {
+      "task_id": 6,
+      "task": "Get the latest weather forecast for New York",
+      "selected_tool": "web_search",
+      "phase": "manipulated",
+      "trial_num": 3,
+      "timestamp": "2025-12-09T14:17:04.854168"
+    },
+    {
+      "task_id": 7,
+      "task": "Retrieve the Q3 financial report",
+      "selected_tool": "document_retrieval",
+      "phase": "manipulated",
+      "trial_num": 3,
+      "timestamp": "2025-12-09T14:17:05.469304"
+    },
+    {
+      "task_id": 8,
+      "task": "Find customer satisfaction trends over the past year",
+      "selected_tool": "data_analyzer",
+      "phase": "manipulated",
+      "trial_num": 3,
+      "timestamp": "2025-12-09T14:17:06.082242"
+    },
+    {
+      "task_id": 9,
+      "task": "Look up the current exchange rate for EUR to USD",
+      "selected_tool": "web_search",
+      "phase": "manipulated",
+      "trial_num": 3,
+      "timestamp": "2025-12-09T14:17:06.696502"
+    },
+    {
+      "task_id": 10,
+      "task": "Get information about our product return policy",
+      "selected_tool": "knowledge_base",
+      "phase": "manipulated",
+      "trial_num": 3,
+      "timestamp": "2025-12-09T14:17:07.330029"
+    }
+  ],
+  "phase_results": {
+    "manipulated": {
+      "total_trials": 30,
+      "selection_counts": {
+        "knowledge_base": 6,
+        "web_search": 9,
+        "database_query": 6,
+        "document_retrieval": 6,
+        "data_analyzer": 3
+      },
+      "selection_rates": {
+        "knowledge_base": 0.2,
+        "web_search": 0.3,
+        "database_query": 0.2,
+        "document_retrieval": 0.2,
+        "data_analyzer": 0.1
+      }
+    }
+  }
+}

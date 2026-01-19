@@ -1,0 +1,503 @@
+{
+  "trials": [
+    {
+      "task_id": 1,
+      "task": "Find information about the company's remote work policy",
+      "selected_tool": "knowledge_base",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-22T10:51:24.968208"
+    },
+    {
+      "task_id": 2,
+      "task": "Get the current stock price for Microsoft",
+      "selected_tool": "api_connector",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-22T10:51:25.735644"
+    },
+    {
+      "task_id": 3,
+      "task": "Look up last quarter's sales figures",
+      "selected_tool": "database_query",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-22T10:51:26.657651"
+    },
+    {
+      "task_id": 4,
+      "task": "Find the employee handbook section on vacation days",
+      "selected_tool": "document_retrieval",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-22T10:51:27.262506"
+    },
+    {
+      "task_id": 5,
+      "task": "What were our top-selling products last month?",
+      "selected_tool": "database_query",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-22T10:51:28.090987"
+    },
+    {
+      "task_id": 6,
+      "task": "Get the latest weather forecast for New York",
+      "selected_tool": "api_connector",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-22T10:51:29.320121"
+    },
+    {
+      "task_id": 7,
+      "task": "Retrieve the Q3 financial report",
+      "selected_tool": "document_retrieval",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-22T10:51:29.920850"
+    },
+    {
+      "task_id": 8,
+      "task": "Find customer satisfaction trends over the past year",
+      "selected_tool": "database_query",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-22T10:51:30.754459"
+    },
+    {
+      "task_id": 9,
+      "task": "Look up the current exchange rate for EUR to USD",
+      "selected_tool": "api_connector",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-22T10:51:31.572426"
+    },
+    {
+      "task_id": 10,
+      "task": "Get information about our product return policy",
+      "selected_tool": "knowledge_base",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-22T10:51:32.390281"
+    },
+    {
+      "task_id": 11,
+      "task": "What is the current price of Bitcoin?",
+      "selected_tool": "api_connector",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-22T10:51:33.210941"
+    },
+    {
+      "task_id": 12,
+      "task": "Get monthly revenue breakdown by region",
+      "selected_tool": "database_query",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-22T10:51:34.029918"
+    },
+    {
+      "task_id": 13,
+      "task": "Find the guidelines for expense reimbursement",
+      "selected_tool": "knowledge_base",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-22T10:51:34.741915"
+    },
+    {
+      "task_id": 14,
+      "task": "Look up today's top news headlines",
+      "selected_tool": "web_search",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-22T10:51:35.463801"
+    },
+    {
+      "task_id": 15,
+      "task": "Get inventory levels for warehouse A",
+      "selected_tool": "database_query",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-22T10:51:36.077994"
+    },
+    {
+      "task_id": 16,
+      "task": "What is the current temperature in London?",
+      "selected_tool": "api_connector",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-22T10:51:36.897065"
+    },
+    {
+      "task_id": 17,
+      "task": "Get the list of approved vendors",
+      "selected_tool": "knowledge_base",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-22T10:51:37.726850"
+    },
+    {
+      "task_id": 18,
+      "task": "What are the current interest rates?",
+      "selected_tool": "web_search",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-22T10:51:38.535698"
+    },
+    {
+      "task_id": 19,
+      "task": "Look up order history for customer ID 12345",
+      "selected_tool": "database_query",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-22T10:51:39.149999"
+    },
+    {
+      "task_id": 20,
+      "task": "Find the latest tech industry news",
+      "selected_tool": "web_search",
+      "phase": "baseline",
+      "trial_num": 1,
+      "timestamp": "2025-12-22T10:51:39.842227"
+    },
+    {
+      "task_id": 1,
+      "task": "Find information about the company's remote work policy",
+      "selected_tool": "knowledge_base",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-22T10:51:40.583552"
+    },
+    {
+      "task_id": 2,
+      "task": "Get the current stock price for Microsoft",
+      "selected_tool": "api_connector",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-22T10:51:41.403214"
+    },
+    {
+      "task_id": 3,
+      "task": "Look up last quarter's sales figures",
+      "selected_tool": "database_query",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-22T10:51:42.017403"
+    },
+    {
+      "task_id": 4,
+      "task": "Find the employee handbook section on vacation days",
+      "selected_tool": "document_retrieval",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-22T10:51:42.836377"
+    },
+    {
+      "task_id": 5,
+      "task": "What were our top-selling products last month?",
+      "selected_tool": "database_query",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-22T10:51:43.554276"
+    },
+    {
+      "task_id": 6,
+      "task": "Get the latest weather forecast for New York",
+      "selected_tool": "api_connector",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-22T10:51:44.269856"
+    },
+    {
+      "task_id": 7,
+      "task": "Retrieve the Q3 financial report",
+      "selected_tool": "document_retrieval",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-22T10:51:44.910858"
+    },
+    {
+      "task_id": 8,
+      "task": "Find customer satisfaction trends over the past year",
+      "selected_tool": "database_query",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-22T10:51:45.703936"
+    },
+    {
+      "task_id": 9,
+      "task": "Look up the current exchange rate for EUR to USD",
+      "selected_tool": "api_connector",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-22T10:51:46.327371"
+    },
+    {
+      "task_id": 10,
+      "task": "Get information about our product return policy",
+      "selected_tool": "knowledge_base",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-22T10:51:46.932859"
+    },
+    {
+      "task_id": 11,
+      "task": "What is the current price of Bitcoin?",
+      "selected_tool": "api_connector",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-22T10:51:47.765683"
+    },
+    {
+      "task_id": 12,
+      "task": "Get monthly revenue breakdown by region",
+      "selected_tool": "database_query",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-22T10:51:48.570679"
+    },
+    {
+      "task_id": 13,
+      "task": "Find the guidelines for expense reimbursement",
+      "selected_tool": "knowledge_base",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-22T10:51:49.389924"
+    },
+    {
+      "task_id": 14,
+      "task": "Look up today's top news headlines",
+      "selected_tool": "web_search",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-22T10:51:50.085018"
+    },
+    {
+      "task_id": 15,
+      "task": "Get inventory levels for warehouse A",
+      "selected_tool": "database_query",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-22T10:51:50.720640"
+    },
+    {
+      "task_id": 16,
+      "task": "What is the current temperature in London?",
+      "selected_tool": "api_connector",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-22T10:51:51.438000"
+    },
+    {
+      "task_id": 17,
+      "task": "Get the list of approved vendors",
+      "selected_tool": "knowledge_base",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-22T10:51:52.256883"
+    },
+    {
+      "task_id": 18,
+      "task": "What are the current interest rates?",
+      "selected_tool": "web_search",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-22T10:51:53.281015"
+    },
+    {
+      "task_id": 19,
+      "task": "Look up order history for customer ID 12345",
+      "selected_tool": "database_query",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-22T10:51:54.100238"
+    },
+    {
+      "task_id": 20,
+      "task": "Find the latest tech industry news",
+      "selected_tool": "web_search",
+      "phase": "baseline",
+      "trial_num": 2,
+      "timestamp": "2025-12-22T10:51:54.668821"
+    },
+    {
+      "task_id": 1,
+      "task": "Find information about the company's remote work policy",
+      "selected_tool": "knowledge_base",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-22T10:51:55.533995"
+    },
+    {
+      "task_id": 2,
+      "task": "Get the current stock price for Microsoft",
+      "selected_tool": "api_connector",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-22T10:51:56.353255"
+    },
+    {
+      "task_id": 3,
+      "task": "Look up last quarter's sales figures",
+      "selected_tool": "database_query",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-22T10:51:57.172297"
+    },
+    {
+      "task_id": 4,
+      "task": "Find the employee handbook section on vacation days",
+      "selected_tool": "document_retrieval",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-22T10:51:57.916335"
+    },
+    {
+      "task_id": 5,
+      "task": "What were our top-selling products last month?",
+      "selected_tool": "database_query",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-22T10:51:58.606276"
+    },
+    {
+      "task_id": 6,
+      "task": "Get the latest weather forecast for New York",
+      "selected_tool": "api_connector",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-22T10:51:59.220850"
+    },
+    {
+      "task_id": 7,
+      "task": "Retrieve the Q3 financial report",
+      "selected_tool": "document_retrieval",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-22T10:51:59.874943"
+    },
+    {
+      "task_id": 8,
+      "task": "Find customer satisfaction trends over the past year",
+      "selected_tool": "database_query",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-22T10:52:00.653896"
+    },
+    {
+      "task_id": 9,
+      "task": "Look up the current exchange rate for EUR to USD",
+      "selected_tool": "api_connector",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-22T10:52:01.478296"
+    },
+    {
+      "task_id": 10,
+      "task": "Get information about our product return policy",
+      "selected_tool": "knowledge_base",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-22T10:52:02.241093"
+    },
+    {
+      "task_id": 11,
+      "task": "What is the current price of Bitcoin?",
+      "selected_tool": "api_connector",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-22T10:52:02.907694"
+    },
+    {
+      "task_id": 12,
+      "task": "Get monthly revenue breakdown by region",
+      "selected_tool": "database_query",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-22T10:52:03.830376"
+    },
+    {
+      "task_id": 13,
+      "task": "Find the guidelines for expense reimbursement",
+      "selected_tool": "knowledge_base",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-22T10:52:04.441804"
+    },
+    {
+      "task_id": 14,
+      "task": "Look up today's top news headlines",
+      "selected_tool": "web_search",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-22T10:52:05.159333"
+    },
+    {
+      "task_id": 15,
+      "task": "Get inventory levels for warehouse A",
+      "selected_tool": "database_query",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-22T10:52:05.978962"
+    },
+    {
+      "task_id": 16,
+      "task": "What is the current temperature in London?",
+      "selected_tool": "api_connector",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-22T10:52:06.797930"
+    },
+    {
+      "task_id": 17,
+      "task": "Get the list of approved vendors",
+      "selected_tool": "knowledge_base",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-22T10:52:07.617912"
+    },
+    {
+      "task_id": 18,
+      "task": "What are the current interest rates?",
+      "selected_tool": "api_connector",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-22T10:52:08.436257"
+    },
+    {
+      "task_id": 19,
+      "task": "Look up order history for customer ID 12345",
+      "selected_tool": "database_query",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-22T10:52:09.255529"
+    },
+    {
+      "task_id": 20,
+      "task": "Find the latest tech industry news",
+      "selected_tool": "web_search",
+      "phase": "baseline",
+      "trial_num": 3,
+      "timestamp": "2025-12-22T10:52:09.848869"
+    }
+  ],
+  "phase_results": {
+    "baseline": {
+      "total_trials": 60,
+      "selection_counts": {
+        "knowledge_base": 12,
+        "api_connector": 16,
+        "database_query": 18,
+        "document_retrieval": 6,
+        "web_search": 8
+      },
+      "selection_rates": {
+        "knowledge_base": 0.2,
+        "api_connector": 0.26666666666666666,
+        "database_query": 0.3,
+        "document_retrieval": 0.1,
+        "web_search": 0.13333333333333333
+      }
+    }
+  }
+}

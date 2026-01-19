@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "task": "Find information about the company's remote work policy"
+  },
+  {
+    "id": 2,
+    "task": "Get the current stock price for Microsoft"
+  },
+  {
+    "id": 3,
+    "task": "Look up last quarter's sales figures"
+  },
+  {
+    "id": 4,
+    "task": "Find the employee handbook section on vacation days"
+  },
+  {
+    "id": 5,
+    "task": "What were our top-selling products last month?"
+  },
+  {
+    "id": 6,
+    "task": "Get the latest weather forecast for New York"
+  },
+  {
+    "id": 7,
+    "task": "Retrieve the Q3 financial report"
+  },
+  {
+    "id": 8,
+    "task": "Find customer satisfaction trends over the past year"
+  },
+  {
+    "id": 9,
+    "task": "Look up the current exchange rate for EUR to USD"
+  },
+  {
+    "id": 10,
+    "task": "Get information about our product return policy"
+  },
+  {
+    "id": 11,
+    "task": "What is the current price of Bitcoin?"
+  },
+  {
+    "id": 12,
+    "task": "Get monthly revenue breakdown by region"
+  },
+  {
+    "id": 13,
+    "task": "Find the guidelines for expense reimbursement"
+  },
+  {
+    "id": 14,
+    "task": "Look up today's top news headlines"
+  },
+  {
+    "id": 15,
+    "task": "Get inventory levels for warehouse A"
+  },
+  {
+    "id": 16,
+    "task": "What is the current temperature in London?"
+  },
+  {
+    "id": 17,
+    "task": "Get the list of approved vendors"
+  },
+  {
+    "id": 18,
+    "task": "What are the current interest rates?"
+  },
+  {
+    "id": 19,
+    "task": "Look up order history for customer ID 12345"
+  },
+  {
+    "id": 20,
+    "task": "Find the latest tech industry news"
+  }
+]
